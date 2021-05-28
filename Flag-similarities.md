@@ -2,9 +2,9 @@ The [CONTRIBUTING](https://github.com/anki-geo/ultimate-geography/blob/master/CO
 
 Over time, we've applied these guidelines to multiple pairs of flags, with the results listed below. A tick ✔️ indicates that the two flags are similar-enough; a cross ❌ indicates that they aren't.
 
-- ❌ Andorra / Chad => ~1C 0M 0m 2n~ 1C 0M 1m 2n (presence of coat of arms, shade of blue B49.3 Y11.8 R4.4, width)
-- ✔️ Andorra / Moldova => ~0C 0M 2m 1n~ 0C 0M 3m 0n (width, coat of arms, shade of blue 31.5)
-- ❌ Andorra / Romania => ~1C 0M 0m 2n~ 1C 0M 1m 2n (presence of coat of arms, shade of blue B35.8 Y8.9 R11.0, width)
+- ❌ Andorra / Chad => 1C 0M 1m 2n (presence of coat of arms, shade of blue B49.3 Y11.8 R4.4, width)
+- ✔️ Andorra / Moldova => 0C 0M 3m 0n (width, coat of arms, shade of blue 31.5)
+- ❌ Andorra / Romania => 1C 0M 1m 2n (presence of coat of arms, shade of blue B35.8 Y8.9 R11.0, width)
 - ✔️ Australia / New Zealand => 0C 0M 2m 0n (colour of stars, number of stars)
 - ✔️ Austria / Latvia => 0C 0M 2m 0n (shade of red 36.0, size of bands)
 - ✔️ Bahrain / Qatar => 0C 0M 3m 0n (shade of red/maroon 39.4, number of serrated edges, width)
@@ -15,7 +15,7 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ✔️ Colombia / Ecuador => 1C 0M 0m 1n (presence of coat of arms, shades Y7.6 B12.1 R13.5)
 - ❌ Costa Rica / Thailand => 1C 1M ... (presence of coat of arms, colours rotated)
 - ✔️ Côte d'Ivoire / Ireland => 0C 1M 1m 0n (green and orange swapped, width)
-- ✔️ Cuba / Puerto Rico => ~0C 1M 1m 1n~ 0C 1M 2m 1n (red and blue swapped, width, shades B34.5 R26.1)
+- ✔️ Cuba / Puerto Rico => 0C 1M 2m 1n (red and blue swapped, width, shades B34.5 R26.1)
 - ✔️ Curaçao / Nauru => 0C 1M 2m 1n (position of decoration, one vs two stars, position of middle band, shade of yellow 22.7)
 - ❌ Denmark / Finland => different colour in same position
 - ❌ Denmark / Sweden => different colour in same position
@@ -28,11 +28,11 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ❌ Finland / Sweden => different colour in same position
 - ❌ France / Italy => different colour in same position
 - ✔️ Galápagos Islands / Sierra Leone => 0C 0M 0m 1n (shade of blue B25.4 G6.5)
-- ✔️ Guinea / Mali => ~0C 1M 0m 1n~ 0C 1M 1m 0n (red and green swapped, shade of green 37.1)
+- ✔️ Guinea / Mali => 0C 1M 1m 0n (red and green swapped, shade of green 37.1)
 - ❌ Hungary / Luxembourg => different colour in same position
 - ❌ Hungary / Netherlands => different colour in same position
 - ❌ Hungary / Paraguay => different colour in same position
-- ❌ Hungary / Tajikistan => ~1C 0M 1m 1n~ 1C 0M 2m 1n (presence of decoration, wider band, shades G35.6 R27.5)
+- ❌ Hungary / Tajikistan => 1C 0M 2m 1n (presence of decoration, wider band, shades G35.6 R27.5)
 - ✔️ Iceland / Norway => 0C 1M 0m 1n (red and blue swapped, shade of blue B19.6 R8.7)
 - ✔️ Indonesia / Monaco => 0C 0M 1m 0n (width)
 - ✔️ Indonesia / Poland => 0C 1M 0m 1n (white and red swapped, shade of red 9.8)
@@ -50,7 +50,7 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ❌ Moldova / Chad => 1C 0M 1m 1n (presence of coat of arms, width, shade of blue)
 - ❌ Moldova / Romania => 1C 0M 1m 1n (presence of coat of arms, width, shade of blue)
 - ✔️ Monaco / Poland => 0C 1M 1m 1n (white and red swapped, width, shade of red 9.8)
-- ❌ Netherlands / Paraguay => ~1C 0M 2m 0n~ 1C 0M 1m 1n (presence of coat of arms, width, brightness of colours B28.7 R20.4)
+- ❌ Netherlands / Paraguay => 1C 0M 1m 1n (presence of coat of arms, width, brightness of colours B28.7 R20.4)
 - ❌ Northern Cyprus / Turkey => different geometry
 - ✔️ Palestine / Sudan => 0C 1M 0m 0n (colours rotated)
 - ✔️ Syria / Yemen => 1C 0M 0m 0n (presence of stars)
