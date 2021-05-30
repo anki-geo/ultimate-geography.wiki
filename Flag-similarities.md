@@ -55,7 +55,7 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ❌ Northern Cyprus / Turkey => different geometry
 - ✔️ Palestine / Sahrawi Arab Democratic Republic => 1C 0M 0m 1n (presence of symbol, shades of colours G0 R5) :hammer:
 - ✔️ Palestine / Sudan => 0C 1M 0m 0n (colours rotated)
-- ✔  Russia / Slovakia => 1C 0M 0m 1n (presence of coat of arms, shades of colours B20 R11) :hammer:
+- ✔️ Russia / Slovakia => 1C 0M 0m 1n (presence of coat of arms, shades of colours B20 R11) :hammer:
 - ❌ Russia / Slovenia => 1C 0M 1m 1n (presence of coat of arms, width, shades of colours B19 R25)
-- ✔  Slovakia / Slovenia => 0C 0M 3m 1n (coat of arms, width, shade of blue B31 R17) :hammer:
+- ✔️ Slovakia / Slovenia => 0C 0M 3m 1n (coat of arms, width, shade of blue B31 R17) :hammer:
 - ✔️ Syria / Yemen => 1C 0M 0m 0n (presence of stars)
