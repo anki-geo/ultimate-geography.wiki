@@ -1,4 +1,4 @@
-This page lists the various translations of the deck and the users who contribute to them. When suggesting or contributing translations, please ping them or add them as reviewers.
+This page lists the various translations of the deck and the users who are able to contribute to them. When suggesting or contributing translations, please ping them or add them as reviewers.
 
 |Code|Language|Translator(s)|
 |---|---|---|
