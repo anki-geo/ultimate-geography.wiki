@@ -12,7 +12,6 @@ If you have the English versions of the deck (standard or extended), you can fol
 ## All other language versions
 
 Due to a mishap with GUIDs (which are about as annoying as they sound :)), the original v4.1 release was buggy.
-QUESTION: Is this too casual? (My point was to emphasise that the problem wasn't on the side of the contents, but of the "plumbing", without digging into the details.)
 The v4.1 release was quickly taken down and the issue fixed in the [v4.1.1 release](https://github.com/anki-geo/ultimate-geography/releases/tag/v4.1.1), but you might have installed the buggy version in the meantime.
 
 You'll have the buggy version if you installed between 1 February and 6 February 2021.  If you don't remember when you installed the deck (I wouldn't, after several months!), you can check whether you have the buggy version of v4.1 ("v4.1.0") with this [debug console](https://docs.ankiweb.net/misc.html#debug-console) snippet:
