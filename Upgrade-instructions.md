@@ -27,10 +27,11 @@ scotland_fields_arr = mw.col.db.execute("SELECT flds FROM notes WHERE GUID = ?",
 if len(scotland_fields_arr) == 1:
     scotland_country_name = scotland_fields_arr[0][0].split('\x1f')[0]
     if scotland_country_name == en_scotland:
-        print("You have the English version of the deck. v4.1.1 and v4.1 are identical for you, so you don't have to worry!")
+        print("You have the English version of the deck.")
+        print("v4.1.1 and v4.1 are identical for you, so you don't have to worry!")
     else:
-        # In principle, it's also possible you have the English version, but changed the name of Scotland.
-        # However, it's unlikely.
+        # In principle, it's also possible you have the English version,
+        # but changed the name of Scotland.  However, it's unlikely.
         print("You have the buggy version of v4.1 (v4.1.0)!")
 else:
     print("You DO NOT have the buggy version of v4.1!")
@@ -388,7 +389,8 @@ def replace_guids(mw, mapping):
         mw.col.db.executemany("UPDATE notes SET guid = ? WHERE guid = ?", [(guid_f, guid_i)])
     # We need to force a full sync!
     mw.col.db.execute("update col set scm=?", int(time.time() * 1000))
-    print("GUID replacement was successful! If you use AnkiWeb, a full upload will be needed next time you sync!")
+    print("GUID replacement was successful!"
+          "If you use AnkiWeb, a full upload will be needed next time you sync!")
     
 replace_guids(mw, guid_mapping)
 ```
@@ -730,7 +732,8 @@ def replace_guids(mw, mapping):
         mw.col.db.executemany("UPDATE notes SET guid = ? WHERE guid = ?", [(guid_f, guid_i)])
     # We need to force a full sync!
     mw.col.db.execute("update col set scm=?", int(time.time() * 1000))
-    print("GUID replacement was successful! If you use AnkiWeb, a full upload will be needed next time you sync!")
+    print("GUID replacement was successful!"
+          "If you use AnkiWeb, a full upload will be needed next time you sync!")
     
 replace_guids(mw, guid_mapping)
 ```
