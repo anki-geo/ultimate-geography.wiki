@@ -398,7 +398,7 @@ replace_guids(mw, guid_mapping)
 If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
-After running the debug console script (and after or before the full sync), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
 ##### Norwegian (Bokmål) deck
 
@@ -741,7 +741,7 @@ replace_guids(mw, guid_mapping)
 If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
-After running the debug console script (and after or before the full sync), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
 #### From v4.1 ("v4.1.0")
 
