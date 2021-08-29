@@ -3,13 +3,13 @@ This page includes instructions on how to upgrade from specific versions of the 
 Unless otherwise mentioned, the version of the deck is given on the deck description page.
 <!-- What about people who move the cards elsewhere and delete the deck itself?  -->
 
-## From v4.1 to v5.0
+# From v4.1 to v5.0
 
-### English versions
+## English versions
 
 If you have the English versions of the deck (standard or extended), you can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-### All other language versions
+## All other language versions
 
 Due to a mishap with GUIDs (which are about as annoying as they sound :)), the original v4.1 release was buggy.
 QUESTION: Is this too casual? (My point was to emphasise that the problem wasn't on the side of the contents, but of the "plumbing", without digging into the details.)
@@ -40,13 +40,13 @@ else:
 If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
-#### From v4.1.1
+### From v4.1.1
 
-##### Not English, French or Norwegian
+#### Not English, French or Norwegian
 
 If you have the Czech, German, Spanish, Dutch, Russian or Swedish version of the deck (standard or extended), you can upgrade using the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-##### French or Norwegian (Bokmål)
+#### French or Norwegian (Bokmål)
 
 If you have the French or Norwegian (Bokmål) versions of the deck, you need to first run a debug console script.
 
@@ -61,7 +61,7 @@ This meant that while it was possible for somebody to have, say, the English, Ge
 This limitation wasn't catastrophic, but it was annoying and confusing to explain, so we decided to migrate the French and Norwegian GUIDs, in order to remove it.
 </details>
 
-###### French
+##### French
 
 You need to run the following [debug console](https://docs.ankiweb.net/misc.html#debug-console) script.  Note that if you use AnkiWeb, a full upload will be necessary the next time you sync.
 
@@ -404,7 +404,7 @@ If you're not familiar with the debug console, you can access it with <kbd>Ctrl<
 
 After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-###### Norwegian (Bokmål)
+##### Norwegian (Bokmål)
 
 You need to run the following [debug console](https://docs.ankiweb.net/misc.html#debug-console) script.  Note that if you use AnkiWeb, a full upload will be necessary the next time you sync.
 
@@ -747,9 +747,9 @@ If you're not familiar with the debug console, you can access it with <kbd>Ctrl<
 
 After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-#### From v4.1 ("v4.1.0")
+### From v4.1 ("v4.1.0")
 
 TODO
 
-## From v4.0
+# From v4.0
 
