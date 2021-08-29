@@ -5,11 +5,11 @@ Unless otherwise mentioned, the version of the deck is given on the deck descrip
 
 ## From v4.1 to v5.0
 
-### English versions of the decks (standard and extended)
+### English versions
 
-You can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+If you have the English versions of the deck (standard or extended), you can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-### All other language versions of the deck
+### All other language versions
 
 Due to a mishap with GUIDs (which are about as annoying as they sound :)), the original v4.1 release was buggy.
 QUESTION: Is this too casual? (My point was to emphasise that the problem wasn't on the side of the contents, but of the "plumbing", without digging into the details.)
@@ -42,7 +42,11 @@ If you're not familiar with the debug console, you can access it with <kbd>Ctrl<
 
 #### From v4.1.1
 
+##### Not English, French or Norwegian
+
 If you have the Czech, German, Spanish, Dutch, Russian or Swedish version of the deck (standard or extended), you can upgrade using the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+
+##### French or Norwegian (Bokmål)
 
 If you have the French or Norwegian (Bokmål) versions of the deck, you need to first run a debug console script.
 
@@ -57,7 +61,7 @@ This meant that while it was possible for somebody to have, say, the English, Ge
 This limitation wasn't catastrophic, but it was annoying and confusing to explain, so we decided to migrate the French and Norwegian GUIDs, in order to remove it.
 </details>
 
-##### French deck
+###### French
 
 You need to run the following [debug console](https://docs.ankiweb.net/misc.html#debug-console) script.  Note that if you use AnkiWeb, a full upload will be necessary the next time you sync.
 
@@ -400,7 +404,7 @@ If you're not familiar with the debug console, you can access it with <kbd>Ctrl<
 
 After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-##### Norwegian (Bokmål) deck
+###### Norwegian (Bokmål)
 
 You need to run the following [debug console](https://docs.ankiweb.net/misc.html#debug-console) script.  Note that if you use AnkiWeb, a full upload will be necessary the next time you sync.
 
