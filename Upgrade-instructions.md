@@ -389,7 +389,7 @@ def replace_guids(mw, mapping):
         mw.col.db.executemany("UPDATE notes SET guid = ? WHERE guid = ?", [(guid_f, guid_i)])
     # We need to force a full sync!
     mw.col.db.execute("update col set scm=?", int(time.time() * 1000))
-    print("GUID replacement was successful!"
+    print("GUID replacement was successful! "
           "If you use AnkiWeb, a full upload will be needed next time you sync!")
     
 replace_guids(mw, guid_mapping)
@@ -732,7 +732,7 @@ def replace_guids(mw, mapping):
         mw.col.db.executemany("UPDATE notes SET guid = ? WHERE guid = ?", [(guid_f, guid_i)])
     # We need to force a full sync!
     mw.col.db.execute("update col set scm=?", int(time.time() * 1000))
-    print("GUID replacement was successful!"
+    print("GUID replacement was successful! "
           "If you use AnkiWeb, a full upload will be needed next time you sync!")
     
 replace_guids(mw, guid_mapping)
