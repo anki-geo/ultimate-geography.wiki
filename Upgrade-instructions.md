@@ -47,24 +47,9 @@ If you have the Czech, German, Spanish, Dutch, Russian or Swedish version of the
 
 #### French or Norwegian (Bokmål)
 
-If you have the French or Norwegian (Bokmål) versions of the deck, you need to first run a debug console script.
+If you have the French or Norwegian (Bokmål) versions of the deck, you need to first run the corresponding [debug console](https://docs.ankiweb.net/misc.html#debug-console) script below. Note that if you use AnkiWeb, a full upload will be necessary the next time you sync.
 
-<details><summary>Rationale if you're interested in why this is necessary</summary>
-
-Every note in Anki has a GUID (globally unique id).  This allows two notes to be recognised as the same, irrespective of what deck, whose collection or what device they're in.
-
-Due to design choices in the previous Deck Manager we used (`anki-dm`), the GUIDs in the English and Norwegian versions of the deck were the same, and so were the GUIDs in the French and Spanish versions of the deck.
-
-This meant that while it was possible for somebody to have, say, the English, German and Spanish decks, in parallel, in the same Anki collection, they could not have both the English and Norwegian decks or both the French and Spanish decks, together.  For instance, if you had the French version of the deck and tried to install the Spanish version, then due to the clashing GUIDs, Anki would think that the notes in the Spanish deck were updates to the notes in the French deck, and would overwrite your French deck, instead of adding the Spanish deck in parallel.
-
-This limitation wasn't catastrophic, but it was annoying and confusing to explain, so we decided to migrate the French and Norwegian GUIDs, in order to remove it.
-</details>
-
-##### French
-
-You need to run the following [debug console](https://docs.ankiweb.net/misc.html#debug-console) script.  Note that if you use AnkiWeb, a full upload will be necessary the next time you sync.
-
-<details><summary>Debug console snippet to migrate the French GUIDs</summary>
+<details><summary>Debug console snippet to migrate the <strong>French GUIDs</strong></strong></summary>
 
 ```python
 guid_mapping = \
@@ -401,13 +386,7 @@ replace_guids(mw, guid_mapping)
 If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
-After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
-
-##### Norwegian (Bokmål)
-
-You need to run the following [debug console](https://docs.ankiweb.net/misc.html#debug-console) script.  Note that if you use AnkiWeb, a full upload will be necessary the next time you sync.
-
-<details><summary>Debug console snippet to migrate the Norwegian GUIDs</summary>
+<details><summary>Debug console snippet to migrate the <strong>Norwegian GUIDs</strong></summary>
 
 ```python
 guid_mapping = \
@@ -745,6 +724,18 @@ If you're not familiar with the debug console, you can access it with <kbd>Ctrl<
 </details>
 
 After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+
+<details><summary>Rationale for migrating the GUIDs, if you're interested in why this is necessary</summary>
+
+Every note in Anki has a GUID (globally unique id).  This allows two notes to be recognised as the same, irrespective of what deck, whose collection or what device they're in.
+
+Due to design choices in the previous Deck Manager we used (`anki-dm`), the GUIDs in the English and Norwegian versions of the deck were the same, and so were the GUIDs in the French and Spanish versions of the deck.
+
+This meant that while it was possible for somebody to have, say, the English, German and Spanish decks, in parallel, in the same Anki collection, they could not have both the English and Norwegian decks or both the French and Spanish decks, together.  For instance, if you had the French version of the deck and tried to install the Spanish version, then due to the clashing GUIDs, Anki would think that the notes in the Spanish deck were updates to the notes in the French deck, and would overwrite your French deck, instead of adding the Spanish deck in parallel.
+
+This limitation wasn't catastrophic, but it was annoying and confusing to explain, so we decided to migrate the French and Norwegian GUIDs, in order to remove it.
+</details>
+
 
 ### From v4.1 ("v4.1.0")
 
