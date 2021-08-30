@@ -3513,3 +3513,15 @@ If you use the French or Norwegian deck, please [follow the instructions for upg
 Note that you might still end up with two decks ("Ultimate Geography" and "Ultimate Geography_2"). This can be dealt with as described in the [v4.1.1 to v5.0 section](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#to-v411).
 
 <!-- Perhaps we should instead have a section "common crowdanki issues", with "apparently duplicate deck is created" as one of them?  This occurs both for the AnkiWeb→CrowdAnki update (due to factors beyond our control) and for some pure CrowdAnki upgrades (due to changes in deck `crowdanki_uuid`s). -->
+
+# From v3.3
+
+## To v4.0
+
+Some notes and cards were removed to reduce bloat. For details, please see the [v4.0 release](https://github.com/anki-geo/ultimate-geography/releases/tag/v4.0). The upgrade process is also described there, in detail.
+
+## To v5.0
+
+If you use the French or Norwegian deck, please [see the instructions for upgrading from v4.1.1 to v5.0, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411). Before upgrading to v5.0 you need to run the corresponding debug console script mentioned there, as a very first step!
+
+(This applies to all decks:) Some notes and cards were removed during the v3.3 → v4.0 transtion, to reduce bloat. You may wish to read the [upgrade process notes for the v4.0 release](https://github.com/anki-geo/ultimate-geography/releases/tag/v4.0).  You can import the "Ultimate Geography Legacy" deck, from there, to separate out (and either explicitly keep or remove) the notes and cards that were removed.  (You do not need to import the actual v4.0 deck, as an intermediate step, though!)
