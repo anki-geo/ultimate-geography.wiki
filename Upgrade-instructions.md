@@ -3509,3 +3509,7 @@ To get back to having a single deck, move any of your own cards out of the origi
 ## To v5.0
 
 If you use the French or Norwegian deck, please [follow the instructions for upgrading from v4.1.1 to v5.0, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411).  Otherwise, you can just follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+
+Note that you might still end up with two decks ("Ultimate Geography" and "Ultimate Geography_2"). This can be dealt with as described in the [v4.1.1 to v5.0 section](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#to-v411).
+
+<!-- Perhaps we should instead have a section "common crowdanki issues", with "apparently duplicate deck is created" as one of them?  This occurs both for the AnkiWeb→CrowdAnki update (due to factors beyond our control) and for some pure CrowdAnki upgrades (due to changes in deck `crowdanki_uuid`s). -->
