@@ -3495,3 +3495,17 @@ replace_guids(mw, guid_mapping)
 
 # From v4.0
 
+## To v4.1.1
+You can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+
+<!-- adapted from https://github.com/anki-geo/ultimate-geography/blob/master/README.md#first-upgrade-after-apkg-import -->
+
+Under some circumstances, you might end up with two decks: your original deck called "Ultimate Geography" and a new, duplicated deck called "Ultimate Geography_2". Unless you created some notes of your own, every card in your original deck should have moved automatically to the new deck and your original deck should now be empty. You can verify this in Anki's [card browser](https://docs.ankiweb.net/#/browsing?id=browsing).
+
+To get back to having a single deck, move any of your own cards out of the original deck and delete it. Then, rename the new deck to "Ultimate Geography".
+
+<!-- end adapted -->
+
+## To v5.0
+
+If you use the French or Norwegian deck, please [follow the instructions for upgrading from v4.1.1 to v5.0, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411).  Otherwise, you can just follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
