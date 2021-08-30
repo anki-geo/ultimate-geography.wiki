@@ -41,7 +41,7 @@ If you're not familiar with the debug console, you can access it with <kbd>Ctrl<
 
 ### From v4.1.1
 
-#### Not English, French or Norwegian
+#### Any language except French and Norwegian
 
 If you have the Czech, German, Spanish, Dutch, Russian or Swedish version of the deck (standard or extended), you can upgrade using the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
