@@ -739,16 +739,11 @@ This limitation wasn't catastrophic, but it was annoying and confusing to explai
 
 ### From v4.1 ("v4.1.0")
 
-Due to the buggy release, you'll need to run one of the [debug console](https://docs.ankiweb.net/misc.html#debug-console) scripts, below, before upgrading.  Precisely which one you need to run depends on which language deck you have.  If you use AnkiWeb, a full upload will be necessary the next time you sync.  After running the relevant debug console script, you can  follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+Before upgrading to v5.0, you need to first run the [debug console](https://docs.ankiweb.net/misc.html#debug-console) script below that corresponds to the language of your deck. If you use AnkiWeb, a full upload will be necessary the next time you sync. After running the relevant debug console script, you can  follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-Note that if you use the English version of the deck you do not need to and SHOULD NOT run any of these scripts!
-If you have a non-English version of the deck, that is not precisely `v4.1` (e.g. v4.1.1 or v4.0 or earlier — [see above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#all-other-language-versions) for how to check whether you have the buggy v4.1), you also do not need to run any of these scripts.
+Note that if you use the English version of the deck you do not need to and SHOULD NOT run any of these scripts! If you have a non-English version of the deck that is not precisely `v4.1` (e.g. v4.1.1 or v4.0 or earlier — [see above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#all-other-language-versions) for how to check whether you have the buggy v4.1), you also do not need to run any of these scripts.
 
-If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the script into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
-
-If you have any doubts please ask in [Discussions](https://github.com/anki-geo/ultimate-geography/discussions) (for instance, in the thread dedicated to the release) or open an issue!
-
-The debug console scripts are below, identified by the language of the deck.
+If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the script into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>. If you have any doubts please ask in [Discussions](https://github.com/anki-geo/ultimate-geography/discussions) (for instance, in the thread dedicated to the release) or open an issue!
 
 <!-- Begin auto-generated -->
 
