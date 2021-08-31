@@ -1,4 +1,6 @@
-This page includes instructions on how to upgrade from specific versions of the deck. If your upgrade scenario is not listed below, please refer to the instructions in the [README](https://github.com/anki-geo/ultimate-geography#upgrading).
+This page includes instructions on how to upgrade from specific versions of the deck. If your upgrade scenario is not listed below, please refer to the instructions in the [README](https://github.com/anki-geo/ultimate-geography#upgrading) and [release notes](https://github.com/anki-geo/ultimate-geography/releases).
+
+Note that these instructions apply only if you care about keeping your progress. If you don't mind starting the deck from scratch, you can always upgrade from any version to the latest by performing a [clean import](https://github.com/anki-geo/ultimate-geography#major-version).
 
 Unless otherwise mentioned, the version of the deck is given on the deck description page.
 <!-- What about people who move the cards elsewhere and delete the deck itself?  -->
