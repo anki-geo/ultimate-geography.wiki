@@ -29,6 +29,7 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ❌ France / Italy => different colour in same position
 - ✔️ Galápagos Islands / Sierra Leone => 0C 0M 0m 1n (shade of blue B25.4 G6.5)
 - ✔️ Guinea / Mali => 0C 1M 1m 0n (red and green swapped, shade of green 37.1)
+- ❌ Haiti / Liechtenstein => decorations of different types in different positions
 - ❌ Hungary / Luxembourg => different colour in same position
 - ❌ Hungary / Netherlands => different colour in same position
 - ❌ Hungary / Paraguay => different colour in same position
