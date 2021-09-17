@@ -39,6 +39,7 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ✔️ Indonesia / Poland => 0C 1M 0m 1n (white and red swapped, shade of red 9.8)
 - ✔️ Iraq / Syria => 0C 1M 0m 0n (text vs two stars)
 - ✔️ Iraq / Yemen => 1C 0M 0m 0n (presence of text)
+- ❌ Italy / Mexico => 1C 0M 1m 1n (presence of coat of arms, difference in ratio, shade of green G29)
 - ❌ Isle of Man / Sicily => different geometry
 - ❌ Jordan / Palestine => 1C 0M 1m 0n (presence of star, length of triangle)
 - ❌ Jordan / Sahrawi Arab Democratic Republic => different symbol in different position
