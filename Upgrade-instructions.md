@@ -7,11 +7,11 @@ Note that these instructions apply only if you care about keeping your progress.
 
 # From v4.1 to v5.0
 
-## English versions
+## English
 
-If you have the English versions of the deck (standard or extended), you can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+If you have the English version of the deck (standard or extended), you can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-## All other language versions
+## All other languages
 
 Due to a mishap with GUIDs (which are about as annoying as they sound :)), the original v4.1 release was buggy.
 The v4.1 release was quickly taken down and the issue fixed in the [v4.1.1 release](https://github.com/anki-geo/ultimate-geography/releases/tag/v4.1.1), but you might have installed the buggy version in the meantime.
