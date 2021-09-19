@@ -2,7 +2,7 @@ This page includes instructions on how to upgrade from specific versions of the 
 
 Note that these instructions apply only if you care about keeping your progress. If you don't mind starting the deck from scratch, you can always upgrade from any version to the latest by performing a [clean import](https://github.com/anki-geo/ultimate-geography#major-version).
 
-Unless otherwise mentioned, the version of the deck is given on the deck description page.
+> Unless otherwise mentioned, the version of the deck is given on the deck description page.
 <!-- What about people who move the cards elsewhere and delete the deck itself?  -->
 
 # From v4.1 to v5.0
