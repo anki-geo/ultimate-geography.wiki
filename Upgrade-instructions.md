@@ -41,6 +41,8 @@ else:
 If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
+Additionally, if you're upgrading the French or Norwegian deck and you wish to keep your progress, you'll need to run a (different) debug console script also when upgrading from the non-buggy version of the deck ([see just below for details](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#french-or-norwegian-bokmål)).
+
 ### From v4.1.1
 
 #### Any language except French and Norwegian
