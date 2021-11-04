@@ -10,3 +10,4 @@ This page lists the various translations of the deck and the users who are able 
 |RU|Russian|@estim|
 |NL|Dutch|@WouterVdS|
 |SV|Swedish|@emiham|
+|PT|Portuguese|@KitsuneModder|
