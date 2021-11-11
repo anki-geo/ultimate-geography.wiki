@@ -7,7 +7,7 @@ This page lists the various translations of the deck and the users who are able 
 |FR|French|@axelboc|
 |NB|Norwegian Bokmål|@Vages|
 |CS|Czech|@Flippo008|
-|RU|Russian|@estim|
+|RU|Russian|@zserghei, @estim|
 |NL|Dutch|@WouterVdS|
 |SV|Swedish|@emiham|
 |PT|Portuguese|@KitsuneModder|
