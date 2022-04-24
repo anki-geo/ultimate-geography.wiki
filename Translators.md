@@ -11,5 +11,5 @@ This page lists the various translations of the deck and the users who are able 
 |NL|Dutch|@WouterVdS|
 |SV|Swedish|@emiham|
 |PT|Portuguese|@KitsuneModder|
-|ZH|Chinese||
+|ZH|Chinese|@ruin1990|
 |PL|Polish|@Astilimos|
