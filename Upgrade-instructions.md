@@ -5,7 +5,7 @@ Note that these instructions apply only if you care about keeping your progress.
 > Unless otherwise mentioned, the version of the deck is given on the deck description page.
 <!-- What about people who move the cards elsewhere and delete the deck itself?  -->
 
-# From v4.1 to v5.0
+# From v4.1 to v5.x
 
 ## English
 
@@ -727,7 +727,7 @@ replace_guids(mw, guid_mapping)
 If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
-After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.0 by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.x by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
 <details><summary>Rationale for migrating the GUIDs, if you're interested in why this is necessary</summary>
 
@@ -743,7 +743,7 @@ This limitation wasn't catastrophic, but it was annoying and confusing to explai
 
 ### From v4.1 ("v4.1.0")
 
-Before upgrading to v5.0, you need to first run the [debug console](https://docs.ankiweb.net/misc.html#debug-console) script below that corresponds to the language of your deck. If you use AnkiWeb, a full upload will be necessary the next time you sync. After running the relevant script, you can  follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading). (If you have the French or Norwegian decks, you DO NOT need to run the 4.1.1 debug console script — you can directly upgrade to v5.0.)
+Before upgrading to v5.x, you need to first run the [debug console](https://docs.ankiweb.net/misc.html#debug-console) script below that corresponds to the language of your deck. If you use AnkiWeb, a full upload will be necessary the next time you sync. After running the relevant script, you can  follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading). (If you have the French or Norwegian decks, you DO NOT need to run the 4.1.1 debug console script — you can directly upgrade to v5.x.)
 
 Note that if you use the English version of the deck you do not need to and SHOULD NOT run any of these scripts! If you have a non-English version of the deck that is not precisely v4.1 (e.g. v4.1.1 or v4.0 or earlier — [see above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#all-other-language-versions) for how to check whether you have the buggy v4.1), you also DO NOT need to run any of these scripts.
 
@@ -3510,11 +3510,11 @@ To get back to having a single deck, move any of your own cards out of the origi
 
 <!-- end adapted -->
 
-## To v5.0
+## To v5.x
 
-If you use the French or Norwegian deck, please [follow the instructions for upgrading from v4.1.1 to v5.0, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411).  Otherwise, you can just follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+If you use the French or Norwegian deck, please [follow the instructions for upgrading from v4.1.1 to v5.x, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411).  Otherwise, you can just follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
 
-Note that you might still end up with two decks ("Ultimate Geography" and "Ultimate Geography_2"). This can be dealt with as described in the [v4.1.1 to v5.0 section](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#to-v411).
+Note that you might still end up with two decks ("Ultimate Geography" and "Ultimate Geography_2"). This can be dealt with as described in the [v4.1.1 to v5.x section](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#to-v411).
 
 <!-- Perhaps we should instead have a section "common crowdanki issues", with "apparently duplicate deck is created" as one of them?  This occurs both for the AnkiWeb→CrowdAnki update (due to factors beyond our control) and for some pure CrowdAnki upgrades (due to changes in deck `crowdanki_uuid`s). -->
 
@@ -3524,8 +3524,8 @@ Note that you might still end up with two decks ("Ultimate Geography" and "Ultim
 
 Some notes and cards were removed to reduce bloat. For details, please see the [v4.0 release](https://github.com/anki-geo/ultimate-geography/releases/tag/v4.0). The upgrade process is also described there, in detail.
 
-## To v5.0
+## To v5.x
 
-If you use the French or Norwegian deck, please [see the instructions for upgrading from v4.1.1 to v5.0, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411). Before upgrading to v5.0 you need to run the corresponding debug console script mentioned there, as a very first step!
+If you use the French or Norwegian deck, please [see the instructions for upgrading from v4.1.1 to v5.x, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411). Before upgrading to v5.x you need to run the corresponding debug console script mentioned there, as a very first step!
 
 (This applies to all decks:) Some notes and cards were removed during the v3.3 → v4.0 transtion, to reduce bloat. You may wish to read the [upgrade process notes for the v4.0 release](https://github.com/anki-geo/ultimate-geography/releases/tag/v4.0).  You can import the "Ultimate Geography Legacy" deck, from there, to separate out (and either explicitly keep or remove) the notes and cards that were removed.  (You do not need to import the actual v4.0 deck, as an intermediate step, though!)
