@@ -10,6 +10,6 @@ This page lists the various translations of the deck and the users who are able 
 |RU|Russian|@zserghei|
 |NL|Dutch|@WouterVdS|
 |SV|Swedish|@emiham|
-|PT|Portuguese|@KitsuneModder|
+|PT|Portuguese|@Kitsune912|
 |ZH|Chinese|@ruin1990|
 |PL|Polish|@Astilimos|
