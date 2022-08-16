@@ -13,3 +13,4 @@ This page lists the various translations of the deck and the users who are able 
 |PT|Portuguese|@Kitsune912|
 |ZH|Chinese|@ruin1990|
 |PL|Polish|@Astilimos|
+|IT|Italian|@giovanni-cutri|
