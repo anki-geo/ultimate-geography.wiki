@@ -5,6 +5,10 @@ Note that these instructions apply only if you care about keeping your progress.
 > Unless otherwise mentioned, the version of the deck is given on the deck description page.
 <!-- What about people who move the cards elsewhere and delete the deck itself?  -->
 
+# From v5.0 to v5.1
+
+Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading). If you see a "Change Note Type" dialog please click OK without changing any of the mappings (Change "Country - Capital" to "Country - Capital" etc.).
+
 # From v4.1 to v5.x
 
 ## English
