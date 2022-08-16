@@ -7,7 +7,7 @@ Note that these instructions apply only if you care about keeping your progress.
 
 # From v5.0 to v5.1
 
-Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog please click OK _without_ changing any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.).
+Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
 
 # From v4.1 to v5.x
 
