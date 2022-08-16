@@ -2,15 +2,15 @@ This page lists the various translations of the deck and the users who are able 
 
 |Code|Language|Translator(s)|
 |---|---|---|
+|CS|Czech|@Flippo008|
 |DE|German|@Erim24|
 |ES|Spanish|@josealberto4444|
 |FR|French|@axelboc|
-|NB|Norwegian Bokmål|@Vages|
-|CS|Czech|@Flippo008|
-|RU|Russian|@zserghei|
-|NL|Dutch|@WouterVdS|
-|SV|Swedish|@emiham|
-|PT|Portuguese|@Kitsune912|
-|ZH|Chinese|@ruin1990|
-|PL|Polish|@Astilimos|
 |IT|Italian|@giovanni-cutri|
+|NB|Norwegian Bokmål|@Vages|
+|NL|Dutch|@WouterVdS|
+|PL|Polish|@Astilimos|
+|PT|Portuguese|@Kitsune912|
+|RU|Russian|@zserghei|
+|SV|Swedish|@emiham|
+|ZH|Chinese|@ruin1990|
