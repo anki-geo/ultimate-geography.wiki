@@ -7,13 +7,13 @@ Note that these instructions apply only if you care about keeping your progress.
 
 # From v5.0 to v5.1
 
-Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading). If you see a "Change Note Type" dialog please click OK without changing any of the mappings (Change "Country - Capital" to "Country - Capital" etc.).
+Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog please click OK _without_ changing any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.).
 
 # From v4.1 to v5.x
 
 ## English
 
-If you have the English version of the deck (standard or extended), you can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+If you have the English version of the deck (standard or extended), you can follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog please click OK _without_ changing any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.).
 
 ## All other languages
 
@@ -51,7 +51,7 @@ Additionally, if you're upgrading the French or Norwegian deck and you wish to k
 
 #### Any language except French and Norwegian
 
-If you have the Czech, German, Spanish, Dutch, Russian or Swedish version of the deck (standard or extended), you can upgrade using the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
+If you have the Czech, German, Spanish, Dutch, Russian or Swedish version of the deck (standard or extended), you can upgrade using the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog please click OK _without_ changing any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.).
 
 #### French or Norwegian (Bokmål)
 
