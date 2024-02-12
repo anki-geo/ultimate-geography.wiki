@@ -3,6 +3,7 @@ This page lists the various translations of the deck and the users who are able 
 |Code|Language|Translator(s)|
 |---|---|---|
 |CS|Czech|@Flippo008|
+|DA|Danish|@Munksgaard|
 |DE|German|@Erim24|
 |ES|Spanish|@josealberto4444|
 |FR|French|@axelboc|
