@@ -16,7 +16,7 @@ At the end of 2023, the [Republic of Artsakh](https://en.wikipedia.org/wiki/Repu
 3. Right-click on one of the entries with sort field "Republic of Artsakh" (there should be 4 or 6 depending on whether you have the standard or extended deck) — it doesn't matter which one you click.
 4. Click on "Notes" > "Delete" (or just "Delete" for some older versions of Anki).
 
-<details><summary>The name of Artsakh in various languages.</summary>
+<details><summary>The name of Artsakh in the relevant languages.</summary>
 
 |Language|Name|
 |---|---|
