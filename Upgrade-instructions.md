@@ -5,6 +5,37 @@ Note that these instructions apply only if you care about keeping your progress.
 > Unless otherwise mentioned, the version of the deck is given on the deck description page.
 <!-- What about people who move the cards elsewhere and delete the deck itself?  -->
 
+# From v5.1 to v5.2 (preliminary)
+
+Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
+
+At the end of 2023, the [Republic of Artsakh](https://en.wikipedia.org/wiki/Republic_of_Artsakh) ceased to exist as independent state; hence the corresponding note has been [removed](https://github.com/anki-geo/ultimate-geography/issues/611) from the _Ultimate Geography_ deck.  However, if you're upgrading, the note will not be automatically removed from your Anki deck!  If you want to remove it, you will need to do so manually.  The easiest way is to:
+
+1. Open the Anki browse window (<kbd>b</kbd>).
+2. Search for "Artsakh" (or the equivalent in the given language — see below).  (If the search box is not already focused, you can focus it with <kbd>Ctrl</kbd><kbd>f</kdb>.)
+3. Right-click on one of the entries with sort field "Republic of Artsakh" (there should be 4 or 6 depending on whether you have the standard or extended deck) — it doesn't matter which one you click.
+4. Click on "Notes" > "Delete" (or just "Delete" for some older versions of Anki).
+
+<details><summary>The name of Artsakh in various languages.</summary>
+
+|Language|Name|
+|---|---|
+|English|"Republic of Artsakh"|
+|German|"Republik Arzach"|
+|Spanish|"República de Artsaj"|
+|French|"Haut-Karabagh"|
+|Norwegian Bokmål|"Nagorno-Karabakh"|
+|Czech|"Republika Arcach"|
+|Russian|"Республика Арцах"|
+|Dutch|"Republiek Artsach"|
+|Swedish|"Nagorno-Karabach"|
+|Portuguese|"Artsque"|
+|Chinese|"阿尔扎赫共和国(Republic of Artsakh)"|
+|Polish|"Górski Karabach"|
+|Italian|"Repubblica dell'Artsakh"|
+
+</details>
+
 # From v5.0 to v5.1
 
 Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
