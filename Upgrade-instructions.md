@@ -36,6 +36,14 @@ At the end of 2023, the [Republic of Artsakh](https://en.wikipedia.org/wiki/Repu
 
 </details>
 
+## Spanish or Chinese
+
+If you have the Spanish or Chinese versions of the deck (standard or extended), then upon upgrading, you will end up with two decks: the original called "Ultimate Geography" and a new one called "Ultimate Geography [ES]" (or "Ultimate Geography [ZH]" for the Chinese version).
+
+If, in CrowdAnki, you have the "Do Not Move Existing Cards" option turned off (the default), then the "new" deck ("Ultimate Geography [ES]" or "Ultimate Geography [ZH]") will contain all the cards that are in the 5.2 version of Ultimate Geography (for the given language), while the "old" deck ("Ultimate Geography") will contain any cards that have been removed (e.g. Artsakh — see above), any cards that you have added yourself and all cards for other language versions of Ultimate Geography.  If you want, you can check whether the "old" deck contains any cards that you want to keep, move these into the "new" deck, and delete the "old" deck.
+
+(Only Spanish and Chinese are affected, because they're currently the only language versions that have their own translated deck descriptions.)
+
 # From v5.0 to v5.1
 
 Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
