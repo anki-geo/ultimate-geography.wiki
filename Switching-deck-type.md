@@ -2,7 +2,7 @@ This is about switching between the standard, extended and experimental/interact
 
 Importing different language versions works seamlessly — the different language versions simply exist side-by-side with separate notes and review histories.  For upgrading the version of your deck — for example extended v5.1 to extended v5.2, see [here](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions).
 
-In contrast to different language versions, the different deck types (standard, extended and experimental/interactive) act as replacements for each other.  This means that all your existing notes are converted to the new note types (e.g. from standard to extended).  As a result, the existing fields in the old notes are mapped onto those in the new note types and your existing cards are mapped onto the new cards.  The way the mapping works and its general implications are described in the next section.  You can also directly skip to the guide/instructions for each of the six possible changes, further down.
+In contrast to different language versions, the different deck types (standard, extended and experimental/interactive) act as replacements for each other.  This means that all your existing notes are converted to the new note types (e.g. from standard to extended).  As a result, the existing fields in the old notes are mapped onto those in the new note types and your existing cards are mapped onto the new cards.  The way the mapping works and its general implications are described in the next section.  You can also directly skip to the guide/instructions for each of the six possible changes, [further down](https://github.com/anki-geo/ultimate-geography/wiki/Switching-deck-type#specific-guides).
 
 ## Details of mapping system
 
