@@ -21,7 +21,20 @@ Note that `_ug-interactive_map_init.js` file is written with readability in mind
 
 # Configuration
 
-Customizable configuration is defined in `_ug-interactive_map_config.js` script of user's `collection.media` folder. Note that only `getUserConfig()` function return object may be edited and modification of any other option may lead to unexpected outcome.
+Customizable configuration is defined as an object inside of a `script` element of "Country - Map" front card template:
+```HTML
+<script>
+  sessionStorage.setItem("userConfig",
+    JSON.stringify({
+      commonFeatures: {
+        ...
+      },
+      commonColors: {
+        ...
+      }
+    }));
+</script>
+```
 
 The configuration consists of 2 self-descriptive parts:
 
@@ -37,6 +50,8 @@ The configuration consists of 2 self-descriptive parts:
   - `tooltipBackground`, `tooltipText` - tooltip colors.
 
 Note that any misconfiguration of the aforementioned properties will lead to the program defaulting to initial values. For example `fasle` string for any of the `commonFeatures` properties or `red` for any of `commonColors`.
+
+Note that any unrelated to property values change of code (e.g. removal  of `JSON.stringify({` line or addition of comma) may break the program, causing it to default to generic globe SVG on the front card side and static fallback image on the back.
 
 # AnkiDroid notice
 
