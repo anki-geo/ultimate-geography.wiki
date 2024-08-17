@@ -57,7 +57,7 @@ When importing you have to make sure that the mappings are as specified in the r
 
 Care needed (for cards), but if taken, there is no review history loss.
 
-### Cards
+#### Cards
 
 Care needed!
 
@@ -70,7 +70,7 @@ Care needed!
 
 where bold means that that value has to be adjusted.
 
-### Fields
+#### Fields
 
 No change needed!
 
@@ -90,7 +90,7 @@ No change needed!
 
 Care needed (for cards), but if taken, there is no review history loss.
 
-### Cards
+#### Cards
 
 Care needed!
 
@@ -103,7 +103,7 @@ Care needed!
 
 where bold means that that value has to be adjusted.
 
-### Fields
+#### Fields
 
 No change needed!
 
@@ -118,13 +118,13 @@ No change needed!
 | Map    | Map  |
 
 
-## Extended -> Experimental/Interactive
+### Extended -> Experimental/Interactive
 
 ("Ultimate Geography [Extended]" -> "Ultimate Geography [Experimental]")
 
 No change needed at all and there will be no data-loss!
 
-### Cards
+#### Cards
 
 | Standard        | Extended        |
 | --------------- | ------------------ |
@@ -135,7 +135,7 @@ No change needed at all and there will be no data-loss!
 | Country - Map | Country - Map |
 | Map - Country    | Map - Country  |
 
-### Fields
+#### Fields
 
 No change needed!
 
@@ -150,13 +150,13 @@ No change needed!
 | Map    | Map  |
 
 
-## Extended -> Standard
+### Extended -> Standard
 
 ("Ultimate Geography [Extended]" -> "Ultimate Geography")
 
 Care needed! Unfortunately, whatever you do, your "Country - Map" and "Country - Flag" cards and review histories will be lost, since the cards will no longer exist.
 
-### Cards
+#### Cards
 
 Care needed!
 
@@ -171,7 +171,7 @@ Care needed!
 
 where bold means that that value has to be adjusted.
 
-### Fields
+#### Fields
 
 No change needed!
 
@@ -186,13 +186,13 @@ No change needed!
 | Map    | Map  |
 
 
-## Experimental/interactive -> Extended
+### Experimental/interactive -> Extended
 
 ("Ultimate Geography [Experimental]" -> "Ultimate Geography [Extended")
 
 No change needed!  There will be no data-loss (unless you've created your own notes with a specified "Region code")!
 
-### Cards
+#### Cards
 
 No change needed!
 
@@ -205,7 +205,7 @@ No change needed!
 | Country - Map | Country - Map |
 | Map - Country    | Map - Country  |
 
-### Fields
+#### Fields
 
 No change needed!
 
@@ -220,13 +220,13 @@ No change needed!
 | Map    | Map  |
 | Region code | Nothing |
 
-## Experimental/interactive -> Standard
+### Experimental/interactive -> Standard
 
 ("Ultimate Geography [Experimental]" -> "Ultimate Geography")
 
 Care needed! Unfortunately, whatever you do, your "Country - Map" and "Country - Flag" cards and review histories will be lost, since the cards will no longer exist.
 
-### Cards
+#### Cards
 
 Care needed!
 
@@ -241,7 +241,7 @@ Care needed!
 
 where bold means that that value has to be adjusted.
 
-### Fields
+#### Fields
 
 No change needed!
 
