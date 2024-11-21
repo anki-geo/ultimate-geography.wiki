@@ -1,3 +1,7 @@
+# Importing
+
+Currently, the procedure for importing and testing the deck is described [in this discussion](https://github.com/anki-geo/ultimate-geography/discussions/649). All feedback is greatly appreciated!
+
 # Glossary
 
 - Interactive map - SVG canvas of a world (or other region) map that responds to user manipulations (i.e. dragging, scrolling, swiping), aiding the user in visual region recognition.
