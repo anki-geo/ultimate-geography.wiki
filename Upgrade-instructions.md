@@ -11,7 +11,7 @@ Please follow the [normal installation/upgrade procedures](https://github.com/an
 
 # From v5.1 to v5.2
 
-Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
+Please follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
 
 At the end of 2023, the [Republic of Artsakh](https://en.wikipedia.org/wiki/Republic_of_Artsakh) ceased to exist as independent state; hence the corresponding note has been [removed](https://github.com/anki-geo/ultimate-geography/issues/611) from the _Ultimate Geography_ deck.  However, if you're upgrading, the note will not be automatically removed from your Anki deck!  If you want to remove it, you will need to do so manually.  The easiest way is to:
 
@@ -50,7 +50,7 @@ If, in CrowdAnki, you have the "Do Not Move Existing Cards" option turned off (t
 
 # From v5.0 to v5.1
 
-Please follow the standard [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
+Please follow the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).  If you see a "Change Note Type" dialog, make sure to select the _Ultimate Geography_ note type in the drop-down menu and to not change any of the mappings (such as `Change "Country - Capital" to "Country - Capital"` etc.) before clicking __OK__.
 
 # From v4.1 to v5.x
 
