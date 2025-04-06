@@ -14,4 +14,5 @@ This page lists the various translations of the deck and the users who are able 
 |PT|Portuguese|@Kitsune912|
 |RU|Russian|@zserghei|
 |SV|Swedish|@emiham|
+|ZH-TW|Chinese (Taiwan)|@KnowScratcher|
 |ZH|Chinese|@ruin1990|
