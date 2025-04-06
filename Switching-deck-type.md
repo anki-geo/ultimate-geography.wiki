@@ -1,4 +1,4 @@
-This is about switching between the standard, extended and experimental/interactive decks.
+This is about switching between the standard, extended and experimental/interactive decks, when importing using CrowdAnki.
 
 Importing different language versions works seamlessly — the different language versions simply exist side-by-side with separate notes and review histories.  For upgrading the version of your deck — for example extended v5.1 to extended v5.2, see [here](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions).
 
