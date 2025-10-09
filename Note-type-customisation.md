@@ -8,4 +8,38 @@ Note that if you do customise your AUG note type and later upgrade your AUG deck
 
 <br/>
 
+# Google maps link
+
+To add a simple Google Maps link to your cards, simply make the edits below. This can be a helpful shortcut for doing further study or answering questions you are curious about, but aren't contained in the cards. For example:
+- Viewing the names of the neighbouring countries
+- Zooming in to areas of interest
+- Scrolling around
+- See where the capital is in the country
+- etc etc
+
+The cards contain the following text by default:
+```
+<div class="value value--top">{{Country}}</div>
+```
+
+Which can simply be replaced with the following:
+```
+<div class="value value--top">
+  <a class="maps-link" href="https://www.google.com/maps/search/{{Country}}">{{Country}}</a>
+</div>
+```
+
+You'll need to do this for backs of all the "Card types" you want to change.
+
+Note you also wnat the following CSS in the styling panel:
+```
+.maps-link {
+  color: white;
+  &:hover {
+    text-decoration: underline;  
+  }
+}
+```
+
+See more in [#716](https://github.com/anki-geo/ultimate-geography/issues/716).
 
