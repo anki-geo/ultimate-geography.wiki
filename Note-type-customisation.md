@@ -14,24 +14,24 @@ To add a simple Google Maps link to your cards, simply make the edits below. Thi
 - Viewing the names of the neighbouring countries
 - Zooming in to areas of interest
 - Scrolling around
-- See where the capital is in the country
+- Seeing where the capital is within the country
 - etc etc
 
-The cards contain the following text by default:
+The cards contain the following at the top of the `Back Template`s by default:
 ```
 <div class="value value--top">{{Country}}</div>
 ```
 
-Which can simply be replaced with the following:
+You can simply replace this with the following:
 ```
 <div class="value value--top">
   <a class="maps-link" href="https://www.google.com/maps/search/{{Country}}">{{Country}}</a>
 </div>
 ```
 
-You'll need to do this for backs of all the "Card types" you want to change.
+You'll need to do this for the backs of all the card types with the UG deck.
 
-Note you also wnat the following CSS in the styling panel:
+Note you probably also want the following CSS in the styling panel:
 ```
 .maps-link {
   color: white;
