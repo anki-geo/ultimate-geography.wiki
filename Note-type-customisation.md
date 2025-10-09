@@ -4,7 +4,7 @@ If you have any such customisations, please feel free to add them below!  If you
 
 ## Warning
 
-Note that if you do customise your AUG note type and later upgrade your AUG deck, then you will unfortunately lose your customisation!  We currently suggest either:
+Note that if you do customise your AUG note type and later upgrade your AUG deck, then you will unfortunately lose your customisation, unless you take care!  We currently suggest either:
 
 1. the annoying (but simple) workaround of copy-pasting your changed versions of the templates or styling to an external file and then copy-pasting back.
 2. cloning the note type and switching to the clone as [described in the README](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#changes-that-are-or-can-be-preserved-:~:text=Customising%20the%20templates%20and%20styles).
