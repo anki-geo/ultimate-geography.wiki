@@ -85,7 +85,7 @@ else:
     print("You DO NOT have the buggy version of v4.1!")
 ```
 
-If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
+If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd> on a US keyboard layout. If you use another layout please adapt this.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
 Additionally, if you're upgrading the French or Norwegian deck and you wish to keep your progress, you'll need to run a (different) debug console script also when upgrading from the non-buggy version of the deck ([see just below for details](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#french-or-norwegian-bokmål)).
@@ -103,6 +103,7 @@ If you have the French or Norwegian (Bokmål) versions of the deck, you need to 
 <details><summary>Debug console snippet to migrate the <strong>French GUIDs</strong></strong></summary>
 
 ```python
+import time
 guid_mapping = \
 [('6=u<D5pin$', 'p);vRzMs+W'),
  ('9hd8!!ycm1', 'Ive-9<)?/'),
@@ -434,12 +435,13 @@ def replace_guids(mw, mapping):
 replace_guids(mw, guid_mapping)
 ```
 
-If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
+If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd> on a US keyboard layout. If you use another layout please adapt this.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
 <details><summary>Debug console snippet to migrate the <strong>Norwegian GUIDs</strong></summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', 'iR~,tG{Val'),
  ('h~5xz+=ke~', 'dYU=!{y0JI'),
@@ -771,7 +773,7 @@ def replace_guids(mw, mapping):
 replace_guids(mw, guid_mapping)
 ```
 
-If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
+If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd> on a US keyboard layout. If you use another layout please adapt this.  After pasting the snippet into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
 </details>
 
 After running the debug console script (and after or before the full sync — it doesn't matter), you can upgrade to v5.x by following the [normal installation/upgrade procedures](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#upgrading).
@@ -794,13 +796,14 @@ Before upgrading to v5.x, you need to first run the [debug console](https://docs
 
 Note that if you use the English version of the deck you do not need to and SHOULD NOT run any of these scripts! If you have a non-English version of the deck that is not precisely v4.1 (e.g. v4.1.1 or v4.0 or earlier — [see above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#all-other-language-versions) for how to check whether you have the buggy v4.1), you also DO NOT need to run any of these scripts.
 
-If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd>.  After pasting the script into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>. If you have any doubts please ask in [Discussions](https://github.com/anki-geo/ultimate-geography/discussions) (for instance, in the thread dedicated to the release) or open an issue!
+If you're not familiar with the debug console, you can access it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>;</kbd> on a US keyboard layout. If you use another layout please adapt this.  After pasting the script into the top box, you can execute it with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>. If you have any doubts please ask in [Discussions](https://github.com/anki-geo/ultimate-geography/discussions) (for instance, in the thread dedicated to the release) or open an issue!
 
 <!-- Begin auto-generated -->
 
 <details><summary>Czech</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', 'C{]JF%%mr*'),
  ('h~5xz+=ke~', 'CzhyKE{%zy'),
@@ -1144,6 +1147,7 @@ replace_guids(mw, guid_mapping)
 <details><summary>German</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', '7rv=E6qjR%'),
  ('h~5xz+=ke~', '!Le9##zdQ2'),
@@ -1487,6 +1491,7 @@ replace_guids(mw, guid_mapping)
 <details><summary>Spanish</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', '6=u<D5pin$'),
  ('h~5xz+=ke~', '9hd8!!ycm1'),
@@ -1830,6 +1835,7 @@ replace_guids(mw, guid_mapping)
 <details><summary>French</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', 'p);vRzMs+W'),
  ('h~5xz+=ke~', 'Ive-9<)?/'),
@@ -2173,6 +2179,7 @@ replace_guids(mw, guid_mapping)
 <details><summary>Norwegian Bokmål</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', 'iR~,tG{Val'),
  ('h~5xz+=ke~', 'dYU=!{y0JI'),
@@ -2516,6 +2523,7 @@ replace_guids(mw, guid_mapping)
 <details><summary>Dutch</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', 'K`AixN?4fO'),
  ('h~5xz+=ke~', 'yM2(NER.TK'),
@@ -2859,6 +2867,7 @@ replace_guids(mw, guid_mapping)
 <details><summary>Russian</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', 'Jm&ky}FZz?'),
  ('h~5xz+=ke~', 'bms0vPoZ2i'),
@@ -3202,6 +3211,7 @@ replace_guids(mw, guid_mapping)
 <details><summary>Swedish</summary>
 
 ```python
+import time
 guid_mapping = \
 [('e+/O]%*qfk', 'M@9EfpNi;z'),
  ('h~5xz+=ke~', 'Gpeah<lh@u'),
