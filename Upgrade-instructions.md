@@ -2,8 +2,7 @@ This page includes instructions on how to upgrade from specific versions of the 
 
 Note that these instructions apply only if you care about keeping your progress. If you don't mind starting the deck from scratch, you can always upgrade from any version to the latest by performing a [clean import](https://github.com/anki-geo/ultimate-geography/blob/master/README.md#major-version).
 
-> Unless otherwise mentioned, the version of the deck is given on the deck description page.
-<!-- What about people who move the cards elsewhere and delete the deck itself?  -->
+> Unless otherwise mentioned, the version of the deck is given on the deck description page.  If, for whatever reason, the deck version is absent from the description page, please see [below, here](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#missing-deck-version).
 
 # From v5.2 to v5.3
 
@@ -3586,3 +3585,10 @@ Some notes and cards were removed to reduce bloat. For details, please see the [
 If you use the French or Norwegian deck, please [see the instructions for upgrading from v4.1.1 to v5.x, above](https://github.com/anki-geo/ultimate-geography/wiki/Upgrade-instructions#from-v411). Before upgrading to v5.x you need to run the corresponding debug console script mentioned there, as a very first step!
 
 (This applies to all decks:) Some notes and cards were removed during the v3.3 → v4.0 transtion, to reduce bloat. You may wish to read the [upgrade process notes for the v4.0 release](https://github.com/anki-geo/ultimate-geography/releases/tag/v4.0).  You can import the "Ultimate Geography Legacy" deck, from there, to separate out (and either explicitly keep or remove) the notes and cards that were removed.  (You do not need to import the actual v4.0 deck, as an intermediate step, though!)
+
+# Missing deck version
+
+As noted above, the deck version will be mentioned in the deck description ("Ultimate Geography v{X.Y}"), under normal circumstances.  If, for whatever reason, the deck version is missing or the deck description is absent altogether, here are some common-sense heuristics for helping guess which version you have:
+
+1. Look at the date that your AUG notes were created or modified and compare them with the dates of [the successive AUG releases](https://github.com/anki-geo/ultimate-geography/releases).  (Both are accessible in the Anki browser (<kbd>b</kdb>) > right click on the column headers > `Created` / `Note modified`.)  Note that the date created should reflect the time of your first AUG import, so it will not take into account re-imports; the date modified will take into account re-imports, but also any times you opened the note in the browser or editor, even if you made no changes.  Note also that even if accurate, the 
+2. Look at the presence or absence of notes that were added or removed in various releases.  (e.g. the Republic of Artsakh present until v5.1.)
