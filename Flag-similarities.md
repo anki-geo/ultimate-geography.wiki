@@ -34,7 +34,7 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ❌ Hungary / Paraguay => different colour in same position
 - ❌ Hungary / Tajikistan => 1C 0M 2m 1n (presence of decoration, wider band, shades G35.6 R27.5)
 - ✔️ Iceland / Norway => 0C 1M 0m 1n (red and blue swapped, shade of blue B19.6 R8.7)
-- ✔️ India / Niger => 0C 1M 2m 1n (embem vs circle, width, shades G47.3, O9.1)
+- ✔️ India / Niger => 0C 1M 2m 1n (embem vs circle, width, shades G47.3, O9.1) [2026]
 - ✔️ Indonesia / Monaco => 0C 0M 1m 0n (width)
 - ✔️ Indonesia / Poland => 0C 1M 0m 1n (white and red swapped, shade of red 9.8)
 - ✔️ Iraq / Yemen => 1C 0M 0m 0n (presence of text)
