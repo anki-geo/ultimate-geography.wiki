@@ -20,7 +20,6 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ❌ Denmark / Finland => different colour in same position
 - ❌ Denmark / Sweden => different colour in same position
 - ✔️ Egypt / Iraq => 0C 1M 0m 0n (emblem vs text)
-- ✔️ Egypt / Syria => 0C 1M 0m 0n (emblem vs two stars)
 - ✔️ Egypt / Yemen => 1C 0M 0m 0n (presence of emblem)
 - ✔️ El Salvador / Nicaragua => 0C 0M 1m 1n (coat of arms, shade of blue 15.3)
 - ✔️ Faroe Islands / Iceland => 0C 1M 0m 1n (white and blue swapped, shade of blue B21.8 R8.43)
@@ -37,7 +36,6 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ✔️ Iceland / Norway => 0C 1M 0m 1n (red and blue swapped, shade of blue B19.6 R8.7)
 - ✔️ Indonesia / Monaco => 0C 0M 1m 0n (width)
 - ✔️ Indonesia / Poland => 0C 1M 0m 1n (white and red swapped, shade of red 9.8)
-- ✔️ Iraq / Syria => 0C 1M 0m 0n (text vs two stars)
 - ✔️ Iraq / Yemen => 1C 0M 0m 0n (presence of text)
 - ❌ Italy / Mexico => 1C 0M 1m 1n (presence of coat of arms, difference in ratio, shade of green G29)
 - ❌ Isle of Man / Sicily => different geometry
@@ -60,4 +58,3 @@ Over time, we've applied these guidelines to multiple pairs of flags, with the r
 - ✔️ Russia / Slovakia => 1C 0M 0m 1n (presence of coat of arms, shades of colours B20 R11)
 - ❌ Russia / Slovenia => 1C 0M 1m 1n (presence of coat of arms, width, shades of colours B19 R25)
 - ✔️ Slovakia / Slovenia => 0C 0M 3m 1n (coat of arms, width, shade of blue B31 R17)
-- ✔️ Syria / Yemen => 1C 0M 0m 0n (presence of stars)
