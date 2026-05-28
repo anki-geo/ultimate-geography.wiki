@@ -8,6 +8,7 @@ This page lists the various translations of the deck and the users who are able 
 |ES|Spanish|@josealberto4444|
 |FR|French|@axelboc|
 |IT|Italian|@giovanni-cutri|
+|HE|Hebrew|@mikecrawford99|
 |NB|Norwegian Bokmål|@Vages|
 |NL|Dutch|@WouterVdS|
 |PL|Polish|@Astilimos|
